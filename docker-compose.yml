@@ -204,6 +204,8 @@ services:
   dash:
     image: grafana/grafana-oss:latest
     hostname: dash
+    deploy:
+       replicas: 0
     environment:
       - TZ=$TZ
     volumes:
